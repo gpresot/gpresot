@@ -240,26 +240,39 @@ Desenvolvi a **landing page** da locadora, com apresentação do plano de fideli
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Bar%20Chart.webp" alt="Bar Chart" width="36" height="36" style="vertical-align: middle;" /> STATUS DO SISTEMA
 <br>
 <div align="center">
-
+ 
 <table>
 <tr>
-<td>
-
+<td align="center" valign="top">
+ 
+### 🐙 GitHub
+ 
 [![GitHub Stats](https://helio-github-stats.vercel.app/api?username=gpresot&custom_title=GitHub+Stats&hide_border=false&border_radius=8&border_color=302b63&bg_color=000000&title_color=00ff9d&icon_color=fafafa&text_color=fafafa&card_width=400&hide_title=false&hide_rank=false&rank_icon=percentile&show_icons=true&include_all_commits=true&line_height=25&text_bold=true&disable_animations=false&number_format=short)](https://nice-readme.vercel.app/github-stats)
-
+ 
 </td>
-<td>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=gpresot&background=000000&border=302b63&stroke=fafafa&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d&currStreakNum=fafafa&sideLabels=fafafa&sideNums=fafafa&dates=808080&border_radius=8&hide_border=false)](https://git.io/streak-stats)
-
+<td align="center" valign="top">
+ 
+### ⏱️ Horas de código
+ 
+[![Tempo de código](https://github-readme-stats.vercel.app/api/wakatime?username=460e147e-39dc-4f95-b687-80ad4df91a1d&range=last_year&custom_title=Tempo+de+c%C3%B3digo+(%C3%BAltimos+12+meses)&layout=compact&langs_count=6&hide_border=false&border_radius=8&border_color=302b63&bg_color=000000&title_color=00ff9d&text_color=fafafa&card_width=400)](https://wakatime.com/@460e147e-39dc-4f95-b687-80ad4df91a1d)
+ 
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+ 
+### 🧬 Linguagens mais usadas
+ 
+[![Most used languages](https://helio-github-stats.vercel.app/api/top-langs?username=gpresot&layout=pie&stats_format=percentages&theme=dark&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Most+used+languages&title_color=00ff9d&bg_color=000000)](https://nice-readme.vercel.app/top-langs)
+ 
 </td>
 </tr>
 </table>
-
-[![Most used languages](https://helio-github-stats.vercel.app/api/top-langs?username=gpresot&layout=pie&stats_format=percentages&theme=dark&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Most+used+languages&title_color=00ff9d&bg_color=000000)](https://nice-readme.vercel.app/top-langs)
-
+ 
+<sub>Tempo de código medido pelo <a href="https://wakatime.com">WakaTime</a> · linguagens calculadas pelos repositórios do GitHub</sub>
+ 
 </div>
-
+ 
 ---
 
 <!-- SNAKE ANIMATION -->
