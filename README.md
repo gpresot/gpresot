@@ -26,8 +26,6 @@
 </td>
 <td><a href="mailto:gui.presot@gmail.com" target="_blank"><img src="https://joaopauloaramuni.github.io/image/gmail3.png?raw=true" width="50px" height="50px"/></a>
 </td>
-<td><a href="https://wa.me/5531995406157" target="_blank"><img src="https://joaopauloaramuni.github.io/image/wpp2.png?raw=true" width="50px" height="50px"/></a>
-</td>
 <td><a href="https://www.instagram.com/guilherme_presot/" target="_blank"><img src="https://joaopauloaramuni.github.io/image/insta2.png?raw=true" width="50px" height="50px"/></a>
 </td>
 <td><a href="https://www.linkedin.com/in/guilhermepresot/" target="_blank"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png?raw=true" width="50px" height="50px"/></a>
@@ -55,6 +53,78 @@ Olá <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Ani
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Graduation%20Cap.webp" alt="Graduation Cap" width="25" height="25" /> Sobre mim
 Minhas habilidades incluem programação em <mark>C, Python e Java</mark>, além de conhecimento em <mark>HTML, CSS e JavaScript</mark>. Venho construindo essa base através de projetos acadêmicos durante minha formação, praticando lógica de programação e versionamento com <mark>Git/GitHub</mark> no dia a dia. Uma das áreas que mais me interessam é a cibersegurança, junto ao desenvolvimento de software. Estou sempre em busca de desafios e oportunidades para aprimorar minhas habilidades, seja em projetos pessoais, acadêmicos ou colaborativos.
 <br>
+
+---
+
+<!-- FOCO ATUAL -->
+## 🔭 Foco atual
+
+- 📚 Aprofundando **React** e **Spring Boot** (back + front) em projetos da faculdade
+- 🔐 Estudando **cibersegurança** em paralelo ao desenvolvimento de software
+- 💼 Em busca de **estágio ou vaga de Dev Jr.**
+
+---
+
+<!-- PROJETOS EM DESTAQUE -->
+## 🚀 Projetos em destaque
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+### 💊 [IntegraMed](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti2-8183100-integra-med)
+Plataforma web para consulta de medicamentos, vacinas e materiais clínicos nos postos de saúde. O cidadão vê, sem criar conta, quais postos próximos têm o item disponível, e os servidores mantêm o estoque por lote atualizado, com previsão de reposição e leitor de código de barras pelo celular. Trabalho interdisciplinar, desenvolvido em grupo.
+<br><br>
+`Java 21` `Spring Boot` `Next.js` `React` `TypeScript` `MongoDB` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 [MedTech](https://github.com/gpresot/MedTech)
+Sistema médico desenvolvido em grupo: pacientes, histórico médico, profissionais, consultas, internações, quartos e procedimentos cirúrgicos, com APIs REST. Fui responsável pelo módulo de **pacientes e histórico médico**.
+<br><br>
+`Java` `API REST` `Trabalho em equipe`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 [Sistema de Aluguel de Carros](https://github.com/gpresot/Sistema-de-Aluguel-de-Carros)
+Sistema de locação de veículos com autenticação, CRUD de clientes e fluxo de pedidos de aluguel com análise e contrato, seguindo arquitetura MVC e modelagem UML.
+<br><br>
+`Java` `Spring Boot` `React` `Vite` `TypeScript` `Supabase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐔 [Frangonauta](https://github.com/gpresot/frangonauta)
+Jogo 2D em que um frango astronauta desvia de meteoros e coleta batatas assadas para pontuar, com ranking e recorde salvos e testes unitários. Projeto final em grupo de Introdução a Algoritmos.
+<br><br>
+`Python` `Pygame` `pytest`
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 [Portfólio](https://github.com/gpresot/Portif-lio)
+Meu site pessoal, com projetos e estatísticas de tempo de código integradas ao WakaTime.
+<br><br>
+`HTML` `CSS` `JavaScript` `WakaTime`
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- EXPERIÊNCIA -->
+## 💼 Experiência
+
+**Freelancer — [Mirgom Locação de Motos](https://mirgomlocacaomotos.com/)** · Ribeirão das Neves, MG
+
+Desenvolvi a **landing page** da locadora, com apresentação do plano de fidelidade (manutenção preventiva, IPVA e seguro inclusos) e contato direto pelo WhatsApp.
 
 ---
 
@@ -156,6 +226,8 @@ Minhas habilidades incluem programação em <mark>C, Python e Java</mark>, além
 
 <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" alt="MongoDB" title="MongoDB" />
 &nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=supabase&theme=dark" height="48" alt="Supabase" title="Supabase" />
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="48" alt="Vercel" title="Vercel (deploy)" />
 
 </div>
@@ -190,10 +262,6 @@ Minhas habilidades incluem programação em <mark>C, Python e Java</mark>, além
 
 ---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-</div>
-
 <!-- SNAKE ANIMATION -->
 ##  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Smileys/Alien%20Monster.webp" alt="Alien Monster" width="32" height="32" style="vertical-align: middle;" /> CONTRIBUTION GRID
 
@@ -217,7 +285,7 @@ Minhas habilidades incluem programação em <mark>C, Python e Java</mark>, além
 <br>
 <div align="center">
   
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=00ff9d)](https://www.linkedin.com/in/guilherme-miranda-presot-466464261/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=00ff9d)](https://www.linkedin.com/in/guilhermepresot/)
 [![Instagram](https://img.shields.io/badge/Instagram-0f0c29?style=for-the-badge&logo=instagram&logoColor=00ff9d)](https://instagram.com/guilherme_presot)
 [![Discord](https://img.shields.io/badge/Discord-0f0c29?style=for-the-badge&logo=discord&logoColor=00ff9d)](https://discord.com/users/presot_)
 [![Gmail](https://img.shields.io/badge/Email-0f0c29?style=for-the-badge&logo=gmail&logoColor=00ff9d)](mailto:gui.presot@gmail.com)
@@ -238,8 +306,6 @@ Minhas habilidades incluem programação em <mark>C, Python e Java</mark>, além
 ╚═╝     ╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝    ╚═╝   
   
 </pre>
-
-
 
 ---
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF9D&width=435&lines=%2F%2FFoi+um+prazer+ter+voc%C3%AA+por+aqui!;%2F%2FVolte+sempre!)](https://git.io/typing-svg)
