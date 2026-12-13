@@ -253,8 +253,10 @@ Desenvolvi a **landing page** da locadora, com apresentação do plano de fideli
 <td align="center" valign="top">
  
 ### ⏱️ Horas de código
- 
+
 [![Tempo de código](https://github-readme-stats.vercel.app/api/wakatime?username=460e147e-39dc-4f95-b687-80ad4df91a1d&range=last_year&custom_title=Tempo+de+c%C3%B3digo+(%C3%BAltimos+12+meses)&layout=compact&langs_count=6&hide_border=false&border_radius=8&border_color=302b63&bg_color=000000&title_color=00ff9d&text_color=fafafa&card_width=400)](https://wakatime.com/@460e147e-39dc-4f95-b687-80ad4df91a1d)
+
+<a href="https://wakatime.com/@460e147e-39dc-4f95-b687-80ad4df91a1d"><img src="https://wakatime.com/badge/user/460e147e-39dc-4f95-b687-80ad4df91a1d.svg" alt="Tempo total de código no WakaTime" /></a>
  
 </td>
 </tr>
